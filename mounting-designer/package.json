@@ -1,0 +1,20 @@
+{
+  "name": "mounting-designer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "书画立轴装裱设计与绫子排料工具",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.3.5"
+  }
+}
